@@ -1,0 +1,15 @@
+name = "telegram-qris-verifier"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[triggers]
+crons = ["* * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "telegram-qris-verifier"
+database_id = "GANTI_DENGAN_ID_DATABASE"
+
+[vars]
+ADMIN_ID = "123456789"
+EXPIRE_MINUTES = "30"
