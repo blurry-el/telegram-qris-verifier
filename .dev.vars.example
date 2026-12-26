@@ -1,0 +1,5 @@
+# Salin menjadi .dev.vars untuk pengembangan lokal. Jangan pernah commit .dev.vars.
+BOT_TOKEN=isi-token-dari-botfather
+TELEGRAM_SECRET=string-acak-minimal-32-karakter
+WEBHOOK_SECRET=string-acak-lain-minimal-32-karakter
+QRIS_STATIC=isi-teks-qris-statis-milikmu
